@@ -117,7 +117,7 @@ src/
 ## 🔗 Frontend
 
 Interface web desenvolvida em React para consumir esta API:  
-👉 [produtos-frontend](https://github.com/seu-usuario/produtos-frontend)
+👉 [produtos-frontend](https://github.com/luisFernandoJv/produtos-frontend)
 
 ---
 
